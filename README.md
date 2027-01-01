@@ -1,4 +1,5 @@
-# 🛒 AI-Powered Personalized Shopping Assistant
+# 🛒 ShopMind: RAG-Powered Shopping Assistant 
+
 ## 
 
 **Score: 100/100** | **Status: Production Ready**
